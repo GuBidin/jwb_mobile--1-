@@ -1,0 +1,51 @@
+name: jwb_mobile
+description: "A new Flutter project."
+publish_to: 'none'
+version: 0.1.0
+
+environment:
+  sdk: ^3.7.2
+
+dependencies:
+  flutter:
+    sdk: flutter
+  firebase_core: ^3.13.1
+  carousel_slider: ^4.2.1
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^5.0.0
+
+flutter:
+  uses-material-design: true
+
+  assets:
+    - assets/logo-blue.png
+    - assets/ac.jpg
+    - assets/al.jpeg
+    - assets/am.jpg
+    - assets/ap.jpeg
+    - assets/ba.png
+    - assets/ce.png
+    - assets/df.png
+    - assets/es.png
+    - assets/go.png
+    - assets/ma.png
+    - assets/mg.png
+    - assets/ms.png
+    - assets/mt.png
+    - assets/pa.png
+    - assets/pb.png
+    - assets/pe.png
+    - assets/pi.png
+    - assets/pr.png
+    - assets/rj.png
+    - assets/rn.png
+    - assets/ro.png
+    - assets/rr.png
+    - assets/rs.png
+    - assets/sc.png
+    - assets/se.jpg
+    - assets/sp.jpeg
+    - assets/to.jpg
